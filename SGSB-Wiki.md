@@ -4,6 +4,7 @@ Welcome to the Smart-Gates-Tolls-and-Safety-Buffers wiki!
 Smart Gates and Safety Buffers (SGSB) — Future Development Roadmap
 
 Building upon the release of version 4.0.5 ("Midnight Train") and its refined trailer activation and hookup stability, here is a structured roadmap for upcoming development milestones:
+
 Phase 1: Post-4.0.5 Optimization & Telemetry Monitoring (Q3 2026)
 
     Trigger Feedback Analysis: Collect community telemetry regarding the extended trigger range parameters and hold timers across complex heavy-haul and multi-axle setups.

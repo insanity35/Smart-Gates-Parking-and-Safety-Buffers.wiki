@@ -1,12 +1,11 @@
-Welcome to the Smart-Gates-Tolls-and-Safety-Buffers wiki!
+Smart Gates and Safety Buffers (SGSB)
 
-Welcome to the SGSB Wiki
+Welcome to the SGSB Wiki!
 
 Smart Gates and Safety Buffers (SGSB) is a comprehensive infrastructure and immersion modification for American Truck Simulator (ATS). Version 4.1 "Midnight Train" introduces advanced map hookup logic alongside a built-in native dynamic parking framework.
-
 Gate Systems & Trigger Standards
 
-SGSB utilizes precise namespace isolation (unit/hookup/animated_gate.sii) to overhaul map gates, tollbooths, border security checkpoints, and industrial barriers without conflicting with base game assets or major map combos like ProMods and Reforma.
+SGSB utilizes precise namespace isolation (/unit/hookup/animated_gate.sii) to overhaul map gates, tollbooths, border security checkpoints, and industrial barriers without conflicting with base game assets or major map combos like ProMods and Reforma.
 
     High-Speed E-Tolls: 125.0m – 135.0m trigger range with 130°–140° orientation tolerance.
 
@@ -15,6 +14,12 @@ SGSB utilizes precise namespace isolation (unit/hookup/animated_gate.sii) to ove
     Secure Industrial Sites & Mines: 15.0m strict guard-check range with 90° orientation tolerance.
 
     Bridge & Lock Gates: 25.0m range with specialized iron sound routing (/sound/world/gate_iron.soundref).
+
+    Western, Mountain, & Midwest DLC Expansions: Regional panorama gates and standard sliding gates across base map and state expansions utilize 125.0m to 135.0m.
+  
+    Directional Rotary & Swing Gates: Standard rotary and swing gate configurations (Group 4) operate at a 125.0m trigger distance.  
+
+    City & Park Gates: Scenic and municipal park gates in Southern and regional expansions use a 125.0m range
 
 Native Dynamic Parking System
 

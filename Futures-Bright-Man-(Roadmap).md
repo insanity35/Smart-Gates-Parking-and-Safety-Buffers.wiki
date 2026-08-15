@@ -3,6 +3,7 @@ Future Roadmap
 Smart Gates and Safety Buffers (SGSB) — Future Development Roadmap
 
 Building upon the release of version 4.1 ("Midnight Train") and its refined trailer activation, hookup stability, and native dynamic parking framework, here is a structured roadmap for upcoming development milestones:
+
 Phase 1: Post-Release Optimization & Telemetry Monitoring (Q3 2026)
 
     Trigger Feedback Analysis: Collect community telemetry regarding extended trigger range parameters and hold timers across complex heavy-haul and multi-axle setups.

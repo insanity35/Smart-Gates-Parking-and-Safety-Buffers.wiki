@@ -15,7 +15,7 @@ Target Parked Vehicles Path: /unit/hookup/parked_vehicle.sii
 
 Compatibility: ATS Base Map, All State DLCs, & Major Map Combos (ProMods / Reforma)
 
-    Note: Tollgates are controlled by tollgate.sii and gate_trigger.sii. Dynamic parking parameters manage rest area slot snapping, company yard alignment, and AI buffer clearance.
+    Note: Tollgates are controlled by tollgate.sii and gate_trigger.sii. When i edit those files to attach to animated_gates.sii it freaks the game out. So tolls in group 1 are usually used for toll gated yards and pickup spots. EX. General Mills in Roswell, NM. Dynamic parking parameters manage rest area slot snapping, company yard alignment, and AI buffer clearance.
 
 1. Core Parameter Standards — Gates
 

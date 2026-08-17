@@ -1,9 +1,16 @@
-Future Roadmap
+SGSB Development Status & Roadmap
+What We Have Done So Far (v4.1.2)
 
-Smart Gates and Safety Buffers (SGSB) — Future Development Roadmap
+    Released SGSB v4.1.2 "Midnight Train" across Steam, Trucky, and GitHub.
 
-Building upon the release of version 4.1 ("Midnight Train") and its refined trailer activation, hookup stability, and native dynamic parking framework, here is a structured roadmap for upcoming development milestones:
+    Separated generic package vans into dedicated company profiles for FedEx and DHL (transit.fedex, transit.dhl).
 
+    Optimized spatial triggers: 25.0m for cash tolls, 20.0m for security checkpoints, and 33.0m for Oregon Slide 4 variants.
+
+    Streamlined Prism3D syntax, metadata, and comment blocks.
+
+
+Future Development Roadmap
 Phase 1: Post-Release Optimization & Telemetry Monitoring (Q3 2026)
 
     Trigger Feedback Analysis: Collect community telemetry regarding extended trigger range parameters and hold timers across complex heavy-haul and multi-axle setups.
@@ -22,7 +29,7 @@ Phase 2: Expanded Gate, Barrier & Dynamic Parking Varieties (Q4 2026)
 
 Phase 3: Enhanced Multiplayer Synchronization & Scale Integration (H1 2027)
 
-    Convoy State Sync: Optimize server-side state replication for animated gates and dynamic parking bay occupancy to ensure smooth, scot-free operation when multiple players traverse the same zones in multiplayer sessions.
+    Convoy State Sync: Optimize server-side state replication for animated gates and dynamic parking bay occupancy to ensure smooth operation when multiple players traverse the same zones in multiplayer sessions.
 
     Weigh Station & Queue Refinements: Fine-tune anti-clipping parameters, staging queues, and spacing rules for inspection lanes during heavy traffic events.
 

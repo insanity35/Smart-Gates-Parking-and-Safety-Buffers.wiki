@@ -2,39 +2,157 @@ Smart Gates and Safety Buffers (SGSB)
 
 Welcome to the SGSB Wiki!
 
-Smart Gates and Safety Buffers (SGSB) is a comprehensive infrastructure and immersion modification for American Truck Simulator (ATS). Version 4.1 "Midnight Train" introduces advanced map hookup logic alongside a built-in native dynamic parking framework.
-Gate Systems & Trigger Standards
+Smart Gates, Parking and Safety Buffers (SGSB)
+Official Wiki & Documentation — v4.1.2 "Midnight Train"
 
-SGSB utilizes precise namespace isolation (/unit/hookup/animated_gate.sii) to overhaul map gates, tollbooths, border security checkpoints, and industrial barriers without conflicting with base game assets or major map combos like ProMods and Reforma.
+Target Environment: American Truck Simulator (ATS)
 
-    High-Speed E-Tolls: 125.0m – 135.0m trigger range with 130°–140° orientation tolerance.
+Target Master File Path: /unit/hookup/animated_gate.sii
 
-    Cash Toll Ramps: 20.0m stop-and-go range with 50° orientation tolerance.
+Target DLC Override Path: /unit/hookup/animated_gate.dlc_or.sii
 
-    Secure Industrial Sites & Mines: 15.0m strict guard-check range with 90° orientation tolerance.
+Target Parked Vehicles Path: /unit/hookup/parked_vehicle.sii
 
-    Bridge & Lock Gates: 25.0m range with specialized iron sound routing (/sound/world/gate_iron.soundref).
+Compatibility: ATS Base Map, All State DLCs, & Major Map Combos (ProMods / Reforma)
 
-    Western, Mountain, & Midwest DLC Expansions: Regional panorama gates and standard sliding gates across base map and state expansions utilize 125.0m to 135.0m.
-  
-    Directional Rotary & Swing Gates: Standard rotary and swing gate configurations (Group 4) operate at a 125.0m trigger distance.  
+    Note: Tollgates are controlled by tollgate.sii and gate_trigger.sii. Dynamic parking parameters manage rest area slot snapping, company yard alignment, and AI buffer clearance.
 
-    City & Park Gates: Scenic and municipal park gates in Southern and regional expansions use a 125.0m range
+1. Core Parameter Standards — Gates
 
-Native Dynamic Parking System
+    High-Speed Approach Range (E-Tolls / Standard Open): 125.0m – 135.0m
 
-The native dynamic parking framework manages spatial clearance, lot snapping, and staging queues entirely on custom isolated namespaces.
+    Stop-and-Go Range (Cash Toll Ramps): 25.0m
 
-    Rest Stops & Truck Stops: 8.0m – 12.0m snap radius for smooth overnight parking UI triggers.
+    Guard-Check / Security Range (Borders, Ports, Mines): 20.0m
 
-    Company Loading Bays: High-precision 5.0m – 7.0m alignment zones designed to eliminate phantom docking rejections across all parking difficulty tiers.
+    Bridge / Lock Gate Range: 25.0m
 
-    Weigh Stations: Regulates queue spacing and anti-clipping parameters for inspection lanes.
+    Orientation Tolerance: 50° (Cash Tolls) to 90° – 140° (Security & Standard)
 
-Installation & Load Order
+    Audio Routing: /sound/world/gate_iron.soundref
 
-    Place SGSB41.scs into your ATS mod directory.
+2. Core Parameter Standards — Dynamic Parking
 
-    In the Mod Manager, position SGSB near the Top of your list, directly below background maps and the Sound Fixes Pack.
+    Rest Area / Truck Stop Snap Radius: 8.0m – 12.0m
 
-    Ensure no legacy or duplicate gate/parking override mods conflict with the sgsb. namespace.
+    Company Prefab Loading Dock Buffer: 5.0m – 7.0m
+
+    Weigh Station Parking Staging Range: 10.0m
+
+    Orientation Alignment Tolerance: 15° – 30° (Precision Docking) / 45° (Pull-in Stalls)
+
+    Parking Difficulty Integration: Synchronized with g_parking_difficulty [1–3]
+
+3. Group Structure Index & Category Standards
+Group 1: Toll Booths — Cash Lanes (Stop-and-Go Range)
+
+    Units: anim_gate3r, anim_gate3l, anim_gate01, anim_gate01.2m, anim_gate02
+
+    Trigger Distance: 25.0m
+
+    Orientation Tolerance: 50°
+
+Group 2: Toll Booths — EZ-Pass / PikePass / E-Toll (High-Speed Range)
+
+    Units: anim_gate4r, anim_gate4l, anim_gatm02, anim_gate.soda_ash, anim_gate.soda_ash2, ag_ks_etoll
+
+    Trigger Distance: 125.0m
+
+    Orientation Tolerance: 130°
+
+Group 3: Base Map & Western / Mountain Expansions (OR, WA, ID, MT, WY, UT, NM, NV)
+
+    Units: ani_slide_01 through ani_slide_3f, Oregon Slide 4 variants (an_slide_f4f, an_slide_b4f), wa_gate_1-3, mt_farm_slide, regional panorama gates
+
+    Trigger Distance: 125.0m to 135.0m (Oregon Slide 4 optimized to 33.0m)
+
+    Orientation Tolerance: 130° to 140°
+
+Group 4: Directional Rotary / Swing Gates
+
+    Units: ag_rotate_ld through rb
+
+    Trigger Distance: 125.0m
+
+    Orientation Tolerance: 135°
+
+    NOTE (v4.1.2): Heavy metal doors (metal_01, metal_rev_01) remain mapped to animated_gate.dlc_or.sii to prevent Oregon DLC collisions. They retain 125m triggers and 135° tolerance.
+
+Group 5: Midwest & Illinois DLC Expansions (KS, NE, MO, IA, IL)
+
+    Units: ag_ks_agri, ag_ne_memorial_cem, ag_mo_stlouis_car4, ag_ia_cedar_rapids, ag_il_chic, ag_il_sprg, ag_il_chund, ag_il_fence, etc.
+
+    Trigger Distance: 125.0m to 135.0m
+
+    Orientation Tolerance: 130° to 140°
+
+Group 6: Southern DLC Expansions (OK, TX, AR, LA) & Toll Ramps
+
+    Units: ag_ok_stroud, ag_la_mandeville_toll (25m tolls); city/park gates (125m)
+
+    Trigger Distance: 25.0m (Tolls) / 125.0m (Scenic/Parks)
+
+    Orientation Tolerance: 130°
+
+Group 7: Special Dynamic Movers & Bridge Gates (Illinois / River Locks)
+
+    Units: ag_il_bridge_gate_1, ag_il_bridge_gate_2, ag_la_lock_gate_02, ag_la_river_floodgate
+
+    Trigger Distance: 25.0m
+
+    Orientation Tolerance: 100°
+
+    Special Audio: /sound/world/gate_iron.soundref
+
+Group 8: Secure Industrial Sites, Mines, Refineries, Ports & Border Checkpoints
+
+    Units: ag_wy_mine, ag_ks_salt, ag_ks_air, ag_tx_oil, ag_wy_refinery, ag_tx_border, ag_tx_brownsville_port, ag_tx_galveston_port, ag_la_cameron_lng, ag_la_lake_charles_port, ag_prefab_mine, ag_prefab_houston_gate1-5, ag_prefab_bus_factory
+
+    Trigger Distance: 20.0m (Strict Guard-Check / Stop-and-Wait)
+
+    Orientation Tolerance: 90°
+
+Group 9: Upcoming / Future State Expansions (Placeholders)
+
+    Units: North Dakota, Indiana, South Dakota framework integration
+
+    Trigger Distance: Pending
+
+    Orientation Tolerance: Pending
+
+4. Parked Vehicle Fleet Management (v4.1.2)
+
+    Units: package_van.always.parked.physics, transit.fedex, transit.dhl
+
+    Behavior: Delivery fleets are cleanly separated into dedicated company profiles for FedEx and DHL to streamline console logs and avoid spawn conflicts.
+
+5. Dynamic Parking & Lot Standards
+Parking Group A: Rest Stops & Scenic Truck Parking
+
+    Units: park_spot_standard, rest_stop_box_med, us_truck_stop_prefab_slot
+
+    Snap / Activation Radius: 10.0m
+
+    Orientation Tolerance: 30°
+
+    Behavior: Seamless auto-snap for rest triggers and overnight parking UI elements.
+
+Parking Group B: Company Loading Bays & Docks
+
+    Units: depot_prefab_dock_slot_a through c, logistics_back_bay_box
+
+    Snap / Activation Radius: 6.0m
+
+    Orientation Tolerance: 15° (High precision for Class 3 parking difficulty)
+
+    Behavior: Tightened collision box tolerances to eliminate phantom docking rejections.
+
+Parking Group C: Weigh Stations & Inspection Staging Lanes
+
+    Units: scale_staging_box, inspection_queue_slot
+
+    Snap / Activation Radius: 12.0m
+
+    Orientation Tolerance: 45°
+
+    Behavior: Regulates queue spacing and prevents vehicle clipping during weigh-in sequences.

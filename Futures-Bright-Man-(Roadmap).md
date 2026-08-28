@@ -3,8 +3,6 @@ From the initial launch to the stable 4.0 architecture, SGSB rapidly established
 
     Foundation & Gate Logic: Introduced baseline Smart Gate mechanics, custom safety buffers, and improved animation triggers.
 
-    Toll & Checkpoint Overhaul: Reworked spatial triggers for cash tolls and border checkpoints across all DLC states.
-
     Dynamic Parking Integration: Replaced static vanilla parking with custom parked vehicle physics and variable fleet spawning.
 
     Collision & Hookup Standardization: Addressed base-game geometry bugs, fixed collider references, and unified trigger distances.

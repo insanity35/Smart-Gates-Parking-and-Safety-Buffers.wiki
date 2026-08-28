@@ -1,7 +1,9 @@
-Smart Gates, Parking and Safety Buffers (SGSB)
-Official Wiki & Documentation — v4.1.4 "Weigh Station Balance & Fleet Flow"
-
-Target Environment: American Truck Simulator (ATS)
+# ══════════════════════════════════════════════════════════════════════════════
+# ██ MOD TITLE: Smart Gates, Dynamic Parking and Safety Buffers (SGSB)         ██
+# ██ VERSION:    4.2 (Major Fleet & Physics Optimization Release)              ██
+# ██ AUTHORS:    meanshadows35 and overdrive                                   ██
+# ██ TARGET:     American Truck Simulator (ATS)                                ██
+# ══════════════════════════════════════════════════════════════════════════════
 
 Target Master File Paths:
 

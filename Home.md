@@ -1,6 +1,6 @@
 
 # MOD TITLE: Smart Gates, Dynamic Parking and Safety Buffers (SGSB)
-# VERSION:    4.2 (Major Fleet & Physics Optimization Release)      
+# VERSION:    26.9.161    
 # AUTHORS:    meanshadows35 and overdrive                                   
 # TARGET:     American Truck Simulator (ATS)
 

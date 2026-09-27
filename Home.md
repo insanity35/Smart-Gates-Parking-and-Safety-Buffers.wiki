@@ -14,3 +14,5 @@ Target Master File Paths:
     /unit/hookup/animated_gate.dlc_*.sii (State DLC Overrides)
 
     /unit/hookup/parked_vehicle.sii (Fleet & Parking Density)
+    
+    /unit/hookup/parked_trailer.sii (trailer parked density)
